@@ -1,5 +1,10 @@
 # Real-Time Event Pipeline
 
+> [!IMPORTANT]
+> **This repository has moved.** The maintained copy is
+> [RuhlinIT/real-time-event-pipeline](https://github.com/RuhlinIT/real-time-event-pipeline).
+> This copy is no longer updated.
+
 [![CI](https://github.com/jsonRUHLS/realitime-event-pipeline/actions/workflows/ci.yaml/badge.svg?branch=main&event=push)](https://github.com/jsonRUHLS/realitime-event-pipeline/actions/workflows/ci.yaml)
 [![Coverage](https://raw.githubusercontent.com/jsonRUHLS/realitime-event-pipeline/badges/badges/coverage.svg)](https://github.com/jsonRUHLS/realitime-event-pipeline/actions/workflows/ci.yaml)
 [![Docker Compose Build](https://github.com/jsonRUHLS/realitime-event-pipeline/actions/workflows/docker-build.yaml/badge.svg?branch=main&event=push)](https://github.com/jsonRUHLS/realitime-event-pipeline/actions/workflows/docker-build.yaml)
